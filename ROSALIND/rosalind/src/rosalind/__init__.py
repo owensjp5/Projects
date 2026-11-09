@@ -40,3 +40,4 @@ from .reversal_distance import reversalDistance
 from .count_subsets import totalSubsets
 from .alternative_splicing import alternateSplices
 from .edit_distance import levenshteinDistance
+from .wobble_bonding import wobbleBonding
