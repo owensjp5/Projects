@@ -30,7 +30,7 @@ def SSA():
         if rand * r_sum > 0 and rand * r_sum < r[0]:
             X.append(cur_X + 1)
 
-        # Degredation event
+        # Degradation event
         elif rand * r_sum > r[0] and rand * r_sum < r_sum:
             X.append(cur_X - 1)
 
